@@ -38,6 +38,7 @@ Transform how you work with BIM, CAD, GIS, and 3D tools — using natural langua
 | [rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp) | Rhino 8 + 115 AI tools | 11 | Python + Rhino |
 | [CAD-MCP](https://github.com/daobataotie/CAD-MCP) | General CAD MCP server | 493 | Python |
 | [Easy-MCP-AutoCad](https://github.com/zh19980811/Easy-MCP-AutoCad) | AutoCAD + AI | 232 | Python + AutoCAD |
+| [Mint Modeler MCP](https://mcp.mint.gg/docs) | Hosted Streamable HTTP MCP server for 3D GLB generation & 8,500+ free CC0 3D models | Hosted | Streamable HTTP (OAuth 2.1) |
 
 ## GIS & Geospatial
 
