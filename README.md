@@ -31,6 +31,7 @@ Transform how you work with BIM, CAD, GIS, and 3D tools — using natural langua
 
 | Server | Description | Stars | Tech |
 |--------|-------------|-------|------|
+| [**CADground**](https://github.com/flatlogic/cadground) | Inspect real-world scans, take measurements and reconstruct editable CAD with a virtual drone | ⭐ 136 | TypeScript + Three.js |
 | [**blender-mcp**](https://github.com/MCPBlender/blender-mcp) | Control Blender 3D with AI — modeling, materials, scenes | 25K | Python + Blender |
 | [**freecad-mcp**](https://github.com/bonninr/freecad_mcp) | FreeCAD + AI via MCP | 216 | Python + FreeCAD |
 | [freecad-ai](https://github.com/ghbalf/freecad-ai) | AI-powered workbench for FreeCAD | 421 | Python + FreeCAD |
