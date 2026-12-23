@@ -38,6 +38,7 @@ Transform how you work with BIM, CAD, GIS, and 3D tools — using natural langua
 | [rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp) | Rhino 8 + 115 AI tools | 11 | Python + Rhino |
 | [CAD-MCP](https://github.com/daobataotie/CAD-MCP) | General CAD MCP server | 493 | Python |
 | [Easy-MCP-AutoCad](https://github.com/zh19980811/Easy-MCP-AutoCad) | AutoCAD + AI | 232 | Python + AutoCAD |
+| [3dstudio-ai-render-mcp](https://github.com/samkostabi/3dstudio-ai-render-mcp) | Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal render; also plugins for SketchUp, Revit, Rhino, Archicad and 3ds Max, and apps in ChatGPT and Claude | New | Node.js stdio bridge (mcp-remote) + hosted OAuth server |
 
 ## GIS & Geospatial
 
